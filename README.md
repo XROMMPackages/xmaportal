@@ -7,9 +7,9 @@ Design and layout by Tom Hoogendyk.
 
 The Multi-Cam Viewer application was developed by Pranavan (Pran) Chanthrakumar (Brown University).
 
-## Visit the [XMAPortal Bitbucket Wiki](https://bitbucket.org/xromm/xmaportal/wiki/Getting%20Started%20with%20XMA%20Portal) for User Manual /Getting Started
+##To request a free copy of the source code for XMAPortal please send email to: xromm "at" brown.edu
 
-To request a free copy of the source code for XMAPortal please send email to: xromm "at" brown.edu
+## Visit the [XMAPortal Bitbucket Wiki](https://bitbucket.org/xromm/xmaportal/wiki/Getting%20Started%20with%20XMA%20Portal) for User Manual /Getting Started
 
 All derivative work based on XMA-Portal code must give proper credit to Brown University and XMA-Portal
 
