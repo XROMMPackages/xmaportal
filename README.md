@@ -13,4 +13,4 @@ The Multi-Cam Viewer application was developed by Pranavan (Pran) Chanthrakumar 
 
 
 ##Funding Acknowledgements
-Support for this work provided by the W.M. Keck Foundation and the National Science Foundation (NSF Research Coordination Network grant, IOS-0840950 and Advances in Biological Informatics DBI-1262156) is gratefully acknowledged.
+Support for this work provided by the W.M. Keck Foundation and the National Science Foundation (NSF Research Coordination Network grant, `IOS-0840950` and Advances in Biological Informatics `DBI-1262156`) is gratefully acknowledged.
