@@ -1,5 +1,5 @@
 ###The [X-ray Motion Analysis (XMA) Portal](http://xmaportal.org) is a web environment for management of [XROMM](http://www.xromm.org) data.
-#Copyright 2014, Brown University, Providence, RI. All Rights Reserved.
+Copyright 2014, Brown University, Providence, RI. All Rights Reserved.
 
 The [XMAPortal](http://xmaportal.org) was developed by Kia Huffman and Prof. Elizabeth Brainerd (Brown University).
 
@@ -16,5 +16,4 @@ All derivative work based on XMA-Portal code must give proper credit to Brown Un
 BROWN UNIVERSITY DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE, INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR ANY PARTICULAR PURPOSE. IN NO EVENT SHALL BROWN UNIVERSITY BE LIABLE FOR ANY SPECIAL, INDIRECT OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 #Funding Acknowledgements
-Support for this work provided by the W.M. Keck Foundation and the National Science Foundation (NSF Research Coordination Network grant, IOS-0840950 and Advances in Biological Informatics DBI-1262156) is gratefully acknowledged. 
-
+Support for this work provided by the W.M. Keck Foundation and the National Science Foundation (NSF Research Coordination Network grant, IOS-0840950 and Advances in Biological Informatics DBI-1262156) is gratefully acknowledged.
