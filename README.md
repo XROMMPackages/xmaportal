@@ -1,16 +1,3 @@
-###The [X-ray Motion Analysis (XMA) Portal](http://xmaportal.org) is a web environment for management of [XROMM](http://www.xromm.org) data.
-Copyright 2014, Brown University, Providence, RI. All Rights Reserved.
+## The [X-ray Motion Analysis (XMA) Portal](http://xmaportal.org) is a web based data management system specifically developed for [XROMM](http://www.xromm.org) data.
 
-The [XMAPortal](http://xmaportal.org) was developed by Kia Huffman and Prof. Elizabeth Brainerd (Brown University).
-
-Design and layout by Tom Hoogendyk.
-
-The Multi-Cam Viewer application was developed by Pranavan (Pran) Chanthrakumar (Brown University).
-
-##To request a free copy of the source code for XMAPortal please send email to: xromm "at" brown.edu
-
-## Visit the [XMAPortal Bitbucket Wiki](https://bitbucket.org/xromm/xmaportal/wiki/Getting%20Started%20with%20XMA%20Portal) for User Manual /Getting Started
-
-
-##Funding Acknowledgements
-Support for this work provided by the W.M. Keck Foundation and the National Science Foundation (NSF Research Coordination Network grant, `IOS-0840950` and Advances in Biological Informatics `DBI-1262156`) is gratefully acknowledged.
+## Visit the [XMAPortal Wiki](https://wiki.brown.edu/confluence/display/ctx/XMA+Portal+User+Manual) for Gettingg Started & User Manual.
