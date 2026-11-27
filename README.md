@@ -1,3 +1,3 @@
-## The [X-ray Motion Analysis (XMA) Portal](http://xmaportal.org) is a web based data management system specifically developed for [XROMM](http://www.xromm.org) data.
+## The [X-ray Motion Analysis (XMA) Portal](https://xma.xromm.brown.edu/) is a web based data management system specifically developed for [XROMM](http://www.xromm.org) data.
 
-## Visit the [XMAPortal Wiki](https://wiki.brown.edu/confluence/display/ctx/XMAPortal+User+Manual) for getting started and user manual.
+
